@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Random Forest,0.6585,0.6333,0.2969,0.4043
+KNN,0.6143,0.5092,0.3242,0.3962
+LVQ,0.6738,0.7333,0.2578,0.3815
+Naive Bayes,0.6113,0.5054,0.1836,0.2693
+AdaBoost,0.6189,0.6,0.0703,0.1259

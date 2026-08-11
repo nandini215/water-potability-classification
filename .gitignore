@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit local secrets (never commit credentials/secrets)
+.streamlit/secrets.toml
+
+# Large/raw local data drops (keep the tracked dataset itself)
+data/*.tmp
+
+# Note: trained model files (models/*.joblib) are intentionally NOT
+# ignored -- they total under 8 MB, well within GitHub's normal file
+# size limits, so they are committed directly. See models/README.md.
