@@ -7,7 +7,7 @@ a live web demo for interactive predictions.
 
 ## Live Demo
 
-[Live Demo](ADD_STREAMLIT_URL_HERE)
+[Live Demo](https://water-potability-classification-pflreb3oxwzw3ykbxnmk4k.streamlit.app/)
 
 A Streamlit web interface for the existing trained Random Forest model —
 enter the 9 water-quality parameters and get an instant Potable / Not
